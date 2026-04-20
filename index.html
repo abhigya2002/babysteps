@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="login-card" aria-label="Login form card">
+      <div class="logo" aria-hidden="true">🛒↑</div>
+
+      <form class="login-form" action="#" method="post">
+        <label class="field" for="username">
+          <span class="field-icon" aria-hidden="true">👤</span>
+          <input
+            id="username"
+            name="username"
+            type="text"
+            placeholder="USERNAME"
+            autocomplete="username"
+            required
+          />
+        </label>
+
+        <label class="field" for="password">
+          <span class="field-icon" aria-hidden="true">🔒</span>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            placeholder="PASSWORD"
+            autocomplete="current-password"
+            required
+          />
+        </label>
+
+        <button type="submit" class="login-btn">LOGIN</button>
+        <a href="#" class="forgot-link">Forgot password?</a>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
